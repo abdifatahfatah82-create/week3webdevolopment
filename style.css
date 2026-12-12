@@ -1,0 +1,127 @@
+
+/* General styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f3f6f8;
+    margin: 0;
+    padding: 30px;
+    color: #333;
+}
+
+/* Main heading card */
+.heading {
+    background-color: #123047;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+h1, h2 {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Form card */
+.form-card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+}
+
+h2 {
+    color: #123047;
+    margin-bottom: 20px;
+}
+
+/* Form styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: 500;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    width: 100%;
+}
+
+/* Button styling */
+button {
+    background-color: #16866a;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #106b54;
+}
+
+/* Table card */
+.table-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+}
+
+/* Expense table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #123047;
+    color: white;
+}
+
+/* Alternating row colours */
+tbody tr:nth-child(even) {
+    background-color: #eaf3f1;
+}
+
+tbody tr:hover {
+    background-color: #dcece7;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .table-card {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 500px;
+    }
+}

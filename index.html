@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Budget Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="heading">
+        <h1>My Budget Tracker</h1>
+        <p>Manage your expenses easily</p>
+    </header>
+
+    <section class="form-card">
+        <h2>Add New Expense</h2>
+
+        <form>
+            <label>Expense Name</label>
+            <input type="text" placeholder="Enter expense name">
+
+            <label>Amount (KSh)</label>
+            <input type="number" placeholder="Enter amount">
+
+            <label>Category</label>
+            <select>
+                <option>Food</option>
+                <option>Transport</option>
+                <option>Rent</option>
+                <option>Entertainment</option>
+                <option>Other</option>
+            </select>
+
+            <label>Date</label>
+            <input type="date">
+
+            <button type="button">Add Expense</button>
+        </form>
+    </section>
+
+    <section class="table-card">
+        <h2>Expense Records</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Amount</th>
+                    <th>Category</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Lunch</td>
+                    <td>KSh 300</td>
+                    <td>Food</td>
+                    <td>12/12/2026</td>
+                </tr>
+
+                <tr>
+                    <td>Bus Fare</td>
+                    <td>KSh 150</td>
+                    <td>Transport</td>
+                    <td>12/12/2026</td>
+                </tr>
+
+                <tr>
+                    <td>Shopping</td>
+                    <td>KSh 800</td>
+                    <td>Other</td>
+                    <td>11/12/2026</td>
+                </tr>
+
+                <tr>
+                    <td>Movie</td>
+                    <td>KSh 500</td>
+                    <td>Entertainment</td>
+                    <td>10/12/2026</td>
+                </tr>
+
+                <tr>
+                    <td>Rent</td>
+                    <td>KSh 5000</td>
+                    <td>Rent</td>
+                    <td>01/12/2026</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+</body>
+</html>
